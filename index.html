@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sovan Rihtysak — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- gutter / grid guide -->
+  <div class="grid-guide" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="nav">
+    <a href="#top" class="nav__mark">SR<span class="nav__cursor">_</span></a>
+    <nav class="nav__links">
+      <a href="#about">01 About</a>
+      <a href="#work">02 Work</a>
+      <a href="#skills">03 Skills</a>
+      <a href="#contact">04 Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta">Get in touch</a>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero__eyebrow">// Software Developer, based in Phnom Penh</p>
+      <h1 class="hero__title">
+        Sovan Rihtysak builds<br>
+        software that <span class="hero__accent">holds up</span><br>
+        under real use.
+      </h1>
+      <p class="hero__lede">
+        I design and ship web applications end to end — from data model to
+        pixel — with a focus on clarity, performance, and code that the next
+        person can actually read.
+      </p>
+      <div class="hero__actions">
+        <a href="#work" class="btn btn--primary">View projects</a>
+        <a href="#contact" class="btn btn--ghost">Say hello</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section__label"><span class="section__num">01</span> About</div>
+      <div class="section__body about__body">
+        <p class="about__text">
+          I'm a full-stack developer who likes problems with a clear before
+          and after: a slow query made fast, a confusing flow made obvious,
+          a fragile script made into a system someone can trust. Most of my
+          work lives across React, Node, and Python, with a growing interest
+          in developer tooling.
+        </p>
+        <p class="about__text">
+          Outside of client work, I contribute to a couple of small open
+          source tools and spend an unreasonable amount of time tuning my
+          terminal setup. This portfolio is placeholder copy — swap it for
+          your own story.
+        </p>
+        <dl class="about__facts">
+          <div><dt>Focus</dt><dd>Full-stack web development</dd></div>
+          <div><dt>Stack</dt><dd>TypeScript · React · Node · Python</dd></div>
+          <div><dt>Based in</dt><dd>Phnom Penh, Cambodia</dd></div>
+          <div><dt>Status</dt><dd class="status--open">Open to work</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="section__label"><span class="section__num">02</span> Selected work</div>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="project__meta">
+            <span class="project__file">/projects/ledger-app.tsx</span>
+            <span class="project__tags">React · Node · PostgreSQL</span>
+          </div>
+          <h3 class="project__title">Ledger — personal finance tracker</h3>
+          <p class="project__desc">
+            A budgeting app with a custom rules engine for auto-categorizing
+            transactions and a dashboard built for speed on slow connections.
+          </p>
+          <div class="project__links">
+            <a href="#">View project →</a>
+            <a href="#">Source</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__meta">
+            <span class="project__file">/projects/queue-cli.py</span>
+            <span class="project__tags">Python · Redis · CLI</span>
+          </div>
+          <h3 class="project__title">Queue — a job runner for small teams</h3>
+          <p class="project__desc">
+            Lightweight background job processor with retries, priorities,
+            and a terminal dashboard, built for teams too small for Kubernetes.
+          </p>
+          <div class="project__links">
+            <a href="#">View project →</a>
+            <a href="#">Source</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__meta">
+            <span class="project__file">/projects/notely.ts</span>
+            <span class="project__tags">Next.js · SQLite · CRDT</span>
+          </div>
+          <h3 class="project__title">Notely — offline-first notes</h3>
+          <p class="project__desc">
+            Notes app that syncs across devices using CRDTs, works fully
+            offline, and never shows a spinner longer than 100ms.
+          </p>
+          <div class="project__links">
+            <a href="#">View project →</a>
+            <a href="#">Source</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section__label"><span class="section__num">03</span> Skills</div>
+      <div class="skills">
+        <div class="skills__group">
+          <h4>Languages</h4>
+          <ul>
+            <li>TypeScript / JavaScript</li>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Go <span class="tag--learning">learning</span></li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h4>Frontend</h4>
+          <ul>
+            <li>React / Next.js</li>
+            <li>HTML &amp; CSS</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h4>Backend</h4>
+          <ul>
+            <li>Node.js / Express</li>
+            <li>PostgreSQL / SQLite</li>
+            <li>REST &amp; GraphQL APIs</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h4>Tooling</h4>
+          <ul>
+            <li>Git &amp; GitHub Actions</li>
+            <li>Docker</li>
+            <li>Vitest / Playwright</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--contact">
+      <div class="section__label"><span class="section__num">04</span> Contact</div>
+      <div class="contact">
+        <h2 class="contact__title">Have a project in mind?<br>Let's talk it through.</h2>
+        <div class="contact__links">
+          <a href="mailto:hello@sovanrihtysak.dev">hello@sovanrihtysak.dev</a>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Resume ↓</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- status bar, styled like an editor status line -->
+  <footer class="statusbar">
+    <span class="statusbar__item">sovan@portfolio</span>
+    <span class="statusbar__item statusbar__branch">⎇ main</span>
+    <span class="statusbar__item statusbar__spacer"></span>
+    <span class="statusbar__item" id="statusbar-pos">Ln 1, Col 1</span>
+    <span class="statusbar__item">UTF-8</span>
+    <span class="statusbar__item">© <span id="statusbar-year"></span></span>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
